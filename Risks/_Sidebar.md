@@ -1,3 +1,4 @@
+### [Home](Home)
 * [About](about)
 * [Config](config)
 * [Contribution Guidelines](contribution-guidelines)
